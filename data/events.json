@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T02:49:24.430889Z",
+  "updated": "2026-11-30T12:48:49.663127Z",
   "source": "https://central.edu/events/list/?ical=1",
   "events": [
     {
@@ -9,14 +9,6 @@
       "location": "Mills Gallery\\, University Street\\, Pella\\, IA\\, USA",
       "url": "https://central.edu/event/mills-gallery-exhibition-fall-student-exhibition/",
       "description": ""
-    },
-    {
-      "title": "Central College Dance team vs State Showcase",
-      "start": "2026-11-29T18:30:00",
-      "end": "2026-11-29T21:30:00",
-      "location": "Pella\\, Iowa\\, P.H. Kuyper Gymnasium",
-      "url": "https://central.edu/event/central-college-dance-team-vs-state-showcase-2/",
-      "description": "Central College Dance team vs State Showcase"
     },
     {
       "title": "Classes Resume",
@@ -240,6 +232,14 @@
       "end": "2026-12-18T00:00:00",
       "location": "",
       "url": "https://central.edu/event/final-exams-3/",
+      "description": ""
+    },
+    {
+      "title": "Residence Halls close; College holiday shutdown begins at 4:30 p.m.",
+      "start": "2026-12-18T00:00:00",
+      "end": "2026-12-19T00:00:00",
+      "location": "",
+      "url": "https://central.edu/event/residence-halls-close-college-holiday-shutdown-begins-at-430-p-m/",
       "description": ""
     }
   ]
