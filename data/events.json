@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T18:58:17.799816Z",
+  "updated": "2026-12-04T09:52:05.857022Z",
   "source": "https://central.edu/events/list/?ical=1",
   "events": [
     {
@@ -9,14 +9,6 @@
       "location": "Mills Gallery\\, University Street\\, Pella\\, IA\\, USA",
       "url": "https://central.edu/event/mills-gallery-exhibition-fall-student-exhibition/",
       "description": ""
-    },
-    {
-      "title": "Central College Dance team vs ISTDA State",
-      "start": "2026-12-03T00:00:00",
-      "end": "2026-12-04T00:00:00",
-      "location": "Des Moines / Casey\u2019s Center",
-      "url": "https://central.edu/event/central-college-dance-team-vs-istda-state-3/",
-      "description": "Central College Dance team vs ISTDA State"
     },
     {
       "title": "Central College Men's Track and Field  Frigid Bee Opener - Limited roster",
@@ -240,6 +232,14 @@
       "end": "2026-12-18T18:00:00",
       "location": "Nashville\\, Tenn.",
       "url": "https://central.edu/event/central-college-womens-wrestling-vs-tbd/",
+      "description": "Central College Women\u2019s Wrestling vs TBD"
+    },
+    {
+      "title": "Central College Women's Wrestling vs TBD",
+      "start": "2026-12-18T16:30:00",
+      "end": "2026-12-18T19:30:00",
+      "location": "Nashville\\, Tenn.",
+      "url": "https://central.edu/event/central-college-womens-wrestling-vs-tbd-2/",
       "description": "Central College Women\u2019s Wrestling vs TBD"
     }
   ]
