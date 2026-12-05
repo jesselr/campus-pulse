@@ -1,15 +1,7 @@
 {
-  "updated": "2026-12-05T01:28:58.973689Z",
+  "updated": "2026-12-05T09:39:22.472175Z",
   "source": "https://central.edu/events/list/?ical=1",
   "events": [
-    {
-      "title": "Mills Gallery Exhibition-Fall Student Exhibition",
-      "start": "2026-11-16T00:00:00",
-      "end": "2026-12-05T00:00:00",
-      "location": "Mills Gallery\\, University Street\\, Pella\\, IA\\, USA",
-      "url": "https://central.edu/event/mills-gallery-exhibition-fall-student-exhibition/",
-      "description": ""
-    },
     {
       "title": "Central College Men's Track and Field  Frigid Bee Opener - Limited roster",
       "start": "2026-12-05T00:00:00",
@@ -241,6 +233,14 @@
       "location": "Nashville\\, Tenn.",
       "url": "https://central.edu/event/central-college-womens-wrestling-vs-tbd-2/",
       "description": "Central College Women\u2019s Wrestling vs TBD"
+    },
+    {
+      "title": "Central College Men's Basketball at Cornell",
+      "start": "2026-12-18T17:00:00",
+      "end": "2026-12-18T19:00:00",
+      "location": "Mount Vernon\\, Iowa",
+      "url": "https://central.edu/event/central-college-mens-basketball-at-cornell/",
+      "description": "Central College Men\u2019s Basketball at Cornell"
     }
   ]
 }
