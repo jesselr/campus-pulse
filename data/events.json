@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T09:39:22.472175Z",
+  "updated": "2026-12-05T18:34:18.688703Z",
   "source": "https://central.edu/events/list/?ical=1",
   "events": [
     {
@@ -17,22 +17,6 @@
       "location": "Davenport\\, Iowa",
       "url": "https://central.edu/event/central-college-womens-track-and-field-frigid-bee-opener-limited-roster-2/",
       "description": "Central College Women\u2019s Track and Field  Frigid Bee Opener \u2013 Limited roster"
-    },
-    {
-      "title": "Central College Women's Wrestling at Buena Vista Open",
-      "start": "2026-12-05T09:00:00",
-      "end": "2026-12-05T12:00:00",
-      "location": "Storm Lake\\, Iowa",
-      "url": "https://central.edu/event/central-college-womens-wrestling-at-buena-vista-open-2/",
-      "description": "Central College Women\u2019s Wrestling at Buena Vista Open"
-    },
-    {
-      "title": "Central College Men's Wrestling at Buena Vista Open",
-      "start": "2026-12-05T09:00:00",
-      "end": "2026-12-05T12:00:00",
-      "location": "La Crosse\\, Wis.",
-      "url": "https://central.edu/event/central-college-mens-wrestling-at-wis-la-crosse-3/",
-      "description": "Central College Men\u2019s Wrestling at Buena Vista Open"
     },
     {
       "title": "Central College Men's Wrestling vs Chicago (Ill.)",
@@ -241,6 +225,22 @@
       "location": "Mount Vernon\\, Iowa",
       "url": "https://central.edu/event/central-college-mens-basketball-at-cornell/",
       "description": "Central College Men\u2019s Basketball at Cornell"
+    },
+    {
+      "title": "Central College Women's Wrestling vs TBD",
+      "start": "2026-12-18T18:00:00",
+      "end": "2026-12-18T21:00:00",
+      "location": "Nashville\\, Tenn.",
+      "url": "https://central.edu/event/central-college-womens-wrestling-vs-tbd-3/",
+      "description": "Central College Women\u2019s Wrestling vs TBD"
+    },
+    {
+      "title": "Central College Women's Basketball at Alverno (Wis.)",
+      "start": "2026-12-19T14:00:00",
+      "end": "2026-12-19T16:00:00",
+      "location": "Milwaukee\\, Wis.",
+      "url": "https://central.edu/event/central-college-womens-basketball-at-alverno-wis/",
+      "description": "Central College Women\u2019s Basketball at Alverno (Wis.)"
     }
   ]
 }
