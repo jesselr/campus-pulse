@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T17:22:41.963262Z",
+  "updated": "2026-12-06T23:30:19.624020Z",
   "source": "https://central.edu/events/list/?ical=1",
   "events": [
     {
@@ -17,14 +17,6 @@
       "location": "Crete\\, Neb.",
       "url": "https://central.edu/event/central-college-womens-track-and-field-doane-happy-holidays-multi-limited-roster/",
       "description": "Central College Women\u2019s Track and Field  Doane Happy Holidays Multi \u2013 Limited roster"
-    },
-    {
-      "title": "Winter Serenade",
-      "start": "2026-12-06T15:00:00",
-      "end": "2026-12-06T16:00:00",
-      "location": "Central Hall / Douwstra Auditorium\\, Peace St\\, Pella\\, IA\\, USA",
-      "url": "https://central.edu/event/winter-serenade/",
-      "description": "Link to event: https://my.central.edu/events/6509342\\nThe Visual and Performing Arts Department presents Winter Serenade: featuring the Symphonic Wind Ensemble\\, Percussion Ensemble\\, and Flying Pans Steel Band."
     },
     {
       "title": "Jazzmania+",
@@ -241,6 +233,14 @@
       "location": "",
       "url": "https://central.edu/event/normal-college-operations-resume/",
       "description": ""
+    },
+    {
+      "title": "Central College Women's Basketball vs Simpson",
+      "start": "2027-01-06T17:30:00",
+      "end": "2027-01-06T19:30:00",
+      "location": "Pella\\, Iowa\\, P.H. Kuyper Gymnasium",
+      "url": "https://central.edu/event/central-college-womens-basketball-vs-simpson-2/",
+      "description": "Central College Women\u2019s Basketball vs Simpson\\nStreaming Video: https://www.centraldutchnetwork.com/centraldutchsports/"
     }
   ]
 }
