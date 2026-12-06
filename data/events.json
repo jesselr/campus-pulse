@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T18:34:18.688703Z",
+  "updated": "2026-12-06T00:43:10.947432Z",
   "source": "https://central.edu/events/list/?ical=1",
   "events": [
     {
@@ -17,38 +17,6 @@
       "location": "Davenport\\, Iowa",
       "url": "https://central.edu/event/central-college-womens-track-and-field-frigid-bee-opener-limited-roster-2/",
       "description": "Central College Women\u2019s Track and Field  Frigid Bee Opener \u2013 Limited roster"
-    },
-    {
-      "title": "Central College Men's Wrestling vs Chicago (Ill.)",
-      "start": "2026-12-05T11:30:00",
-      "end": "2026-12-05T14:30:00",
-      "location": "La Crosse\\, Wis.",
-      "url": "https://central.edu/event/central-college-mens-wrestling-vs-chicago-ill/",
-      "description": "Central College Men\u2019s Wrestling vs Chicago (Ill.)\\nStreaming Video: https://www.wiacnetwork.com/uwlacrosse/"
-    },
-    {
-      "title": "Central College Men's Basketball vs Maharishi International",
-      "start": "2026-12-05T13:00:00",
-      "end": "2026-12-05T15:00:00",
-      "location": "Pella\\, Iowa\\, P.H. Kuyper Gymnasium",
-      "url": "https://central.edu/event/central-college-mens-basketball-vs-maharishi-international/",
-      "description": "Central College Men\u2019s Basketball vs Maharishi International\\nStreaming Video: https://www.centraldutchnetwork.com/centraldutchsports/"
-    },
-    {
-      "title": "Central College Men's Wrestling vs North Central (Ill.)",
-      "start": "2026-12-05T13:00:00",
-      "end": "2026-12-05T16:00:00",
-      "location": "La Crosse\\, Wis.",
-      "url": "https://central.edu/event/central-college-mens-wrestling-vs-north-central-ill/",
-      "description": "Central College Men\u2019s Wrestling vs North Central (Ill.)\\nStreaming Video: https://www.wiacnetwork.com/uwlacrosse/"
-    },
-    {
-      "title": "Central College Women's Basketball at Wis.-River Falls",
-      "start": "2026-12-05T15:00:00",
-      "end": "2026-12-05T17:00:00",
-      "location": "River Falls\\, Wis.",
-      "url": "https://central.edu/event/central-college-womens-basketball-at-wis-river-falls-2/",
-      "description": "Central College Women\u2019s Basketball at Wis.-River Falls\\nStreaming Video: https://www.wiacnetwork.com/riverfalls/"
     },
     {
       "title": "Central College Men's Track and Field  Doane Happy Holidays Multi - Limited roster",
@@ -241,6 +209,38 @@
       "location": "Milwaukee\\, Wis.",
       "url": "https://central.edu/event/central-college-womens-basketball-at-alverno-wis/",
       "description": "Central College Women\u2019s Basketball at Alverno (Wis.)"
+    },
+    {
+      "title": "Fall Semester Final Grades Due (Mon. Noon)",
+      "start": "2026-12-21T00:00:00",
+      "end": "2026-12-22T00:00:00",
+      "location": "",
+      "url": "https://central.edu/event/fall-semester-final-grades-due-mon-noon/",
+      "description": ""
+    },
+    {
+      "title": "Central College Men's Basketball vs St. Scholastica (Minn.)",
+      "start": "2026-12-29T15:00:00",
+      "end": "2026-12-29T17:00:00",
+      "location": "Pella\\, Iowa\\, P.H. Kuyper Gymnasium",
+      "url": "https://central.edu/event/central-college-mens-basketball-vs-st-scholastica-minn/",
+      "description": "Central College Men\u2019s Basketball vs St. Scholastica (Minn.)\\nStreaming Video: https://www.centraldutchnetwork.com/centraldutchsports/"
+    },
+    {
+      "title": "Central College Men's Basketball vs East Texas Baptist",
+      "start": "2026-12-31T15:00:00",
+      "end": "2026-12-31T17:00:00",
+      "location": "Pella\\, Iowa\\, P.H. Kuyper Gymnasium",
+      "url": "https://central.edu/event/central-college-mens-basketball-vs-east-texas-baptist/",
+      "description": "Central College Men\u2019s Basketball vs East Texas Baptist\\nStreaming Video: https://www.centraldutchnetwork.com/centraldutchsports/"
+    },
+    {
+      "title": "Central College Men's Wrestling vs Under Armour Invitational",
+      "start": "2027-01-02T00:00:00",
+      "end": "2027-01-03T00:00:00",
+      "location": "Pella\\, Iowa\\, H.S. Kuyper Fieldhouse",
+      "url": "https://central.edu/event/central-college-mens-wrestling-vs-under-armour-invitational/",
+      "description": "Central College Men\u2019s Wrestling vs Under Armour Invitational\\nStreaming Video: https://www.centraldutchnetwork.com/centraldutchsports/"
     }
   ]
 }
