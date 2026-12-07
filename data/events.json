@@ -1,23 +1,7 @@
 {
-  "updated": "2026-12-07T05:45:39.115396Z",
+  "updated": "2026-12-07T18:09:32.884451Z",
   "source": "https://central.edu/events/list/?ical=1",
   "events": [
-    {
-      "title": "Central College Men's Track and Field  Doane Happy Holidays Multi - Limited roster",
-      "start": "2026-12-06T00:00:00",
-      "end": "2026-12-07T00:00:00",
-      "location": "Crete\\, Neb.",
-      "url": "https://central.edu/event/central-college-mens-track-and-field-doane-happy-holidays-multi-limited-roster/",
-      "description": "Central College Men\u2019s Track and Field  Doane Happy Holidays Multi \u2013 Limited roster"
-    },
-    {
-      "title": "Central College Women's Track and Field  Doane Happy Holidays Multi - Limited roster",
-      "start": "2026-12-06T00:00:00",
-      "end": "2026-12-07T00:00:00",
-      "location": "Crete\\, Neb.",
-      "url": "https://central.edu/event/central-college-womens-track-and-field-doane-happy-holidays-multi-limited-roster/",
-      "description": "Central College Women\u2019s Track and Field  Doane Happy Holidays Multi \u2013 Limited roster"
-    },
     {
       "title": "Christmas Candlelight Concerts",
       "start": "2026-12-10T19:30:00",
@@ -241,6 +225,22 @@
       "location": "Pella\\, Iowa\\, P.H. Kuyper Gymnasium",
       "url": "https://central.edu/event/central-college-mens-basketball-vs-simpson-2/",
       "description": "Central College Men\u2019s Basketball vs Simpson\\nStreaming Video: https://www.centraldutchnetwork.com/centraldutchsports/"
+    },
+    {
+      "title": "Central College Men's Wrestling vs TBD",
+      "start": "2027-01-08T00:00:00",
+      "end": "2027-01-09T00:00:00",
+      "location": "Cedar Falls\\, Iowa",
+      "url": "https://central.edu/event/central-college-mens-wrestling-vs-tbd-11/",
+      "description": "Central College Men\u2019s Wrestling vs TBD"
+    },
+    {
+      "title": "Central College Men's Wrestling vs TBD",
+      "start": "2027-01-08T00:00:00",
+      "end": "2027-01-09T00:00:00",
+      "location": "Cedar Falls\\, Iowa",
+      "url": "https://central.edu/event/central-college-mens-wrestling-vs-tbd-13/",
+      "description": "Central College Men\u2019s Wrestling vs TBD"
     }
   ]
 }
