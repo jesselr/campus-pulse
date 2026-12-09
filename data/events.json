@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T18:54:05.167842Z",
+  "updated": "2026-12-09T03:58:28.510119Z",
   "source": "https://central.edu/events/list/?ical=1",
   "events": [
     {
@@ -51,14 +51,6 @@
       "description": "Central College Men\u2019s Track and Field  Jimmy Grant Alumni Invitational\t \u2013 Limited roster"
     },
     {
-      "title": "Central College Women's Track and Field  Jimmy Grant Alumni Invitational\t - Limited roster",
-      "start": "2026-12-12T00:00:00",
-      "end": "2026-12-13T00:00:00",
-      "location": "Iowa City\\, Iowa",
-      "url": "https://central.edu/event/central-college-womens-track-and-field-jimmy-grant-alumni-invitational-limited-roster/",
-      "description": "Central College Women\u2019s Track and Field  Jimmy Grant Alumni Invitational\t \u2013 Limited roster"
-    },
-    {
       "title": "Central College Women's Basketball vs Wis.-Stout",
       "start": "2026-12-12T12:00:00",
       "end": "2026-12-12T14:00:00",
@@ -67,12 +59,20 @@
       "description": "Central College Women\u2019s Basketball vs Wis.-Stout\\nStreaming Video: https://www.centraldutchnetwork.com/centraldutchsports/"
     },
     {
-      "title": "Central College Women's Wrestling vs Buena Vista",
-      "start": "2026-12-12T13:30:00",
-      "end": "2026-12-12T16:30:00",
+      "title": "Central College Women's Track and Field  Jimmy Grant Alumni Invitational\t - Limited roster",
+      "start": "2026-12-12T12:00:00",
+      "end": "2026-12-12T15:00:00",
+      "location": "Iowa City\\, Iowa",
+      "url": "https://central.edu/event/central-college-womens-track-and-field-jimmy-grant-alumni-invitational-limited-roster/",
+      "description": "Central College Women\u2019s Track and Field  Jimmy Grant Alumni Invitational\t \u2013 Limited roster"
+    },
+    {
+      "title": "CANCELLED Central College Women's Wrestling vs Buena Vista",
+      "start": "2026-12-12T12:30:00",
+      "end": "2026-12-12T15:30:00",
       "location": "Pella\\, Iowa\\, P.H. Kuyper Gymnasium",
       "url": "https://central.edu/event/central-college-womens-wrestling-vs-buena-vista/",
-      "description": "Central College Women\u2019s Wrestling vs Buena Vista"
+      "description": "CANCELLED Central College Women\u2019s Wrestling vs Buena Vista"
     },
     {
       "title": "Central College Men's Wrestling vs Cornell",
@@ -88,7 +88,7 @@
       "end": "2026-12-12T18:00:00",
       "location": "Arden Hills\\, Minn.",
       "url": "https://central.edu/event/central-college-mens-basketball-at-bethel-minn/",
-      "description": "Central College Men\u2019s Basketball at Bethel (Minn.)"
+      "description": "Central College Men\u2019s Basketball at Bethel (Minn.)\\nStreaming Video: https://www.centraldutchnetwork.com/centraldutchsports/"
     },
     {
       "title": "Christmas Candlelight Concerts",
@@ -160,7 +160,7 @@
       "end": "2026-12-19T16:00:00",
       "location": "Milwaukee\\, Wis.",
       "url": "https://central.edu/event/central-college-womens-basketball-at-alverno-wis/",
-      "description": "Central College Women\u2019s Basketball at Alverno (Wis.)"
+      "description": "Central College Women\u2019s Basketball at Alverno (Wis.)\\nStreaming Video: https://athletics.alverno.edu/sports/2026/7/31/alverno-athletics-broadcasts-on-hudl-tv.aspx"
     },
     {
       "title": "Fall Semester Final Grades Due (Mon. Noon)",
