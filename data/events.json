@@ -1,39 +1,7 @@
 {
-  "updated": "2026-12-11T15:35:25.536483Z",
+  "updated": "2026-12-12T07:58:18.301842Z",
   "source": "https://central.edu/events/list/?ical=1",
   "events": [
-    {
-      "title": "Last Day of Fall Semester Classes (Fri.)",
-      "start": "2026-12-11T00:00:00",
-      "end": "2026-12-12T00:00:00",
-      "location": "",
-      "url": "https://central.edu/event/last-day-of-fall-semester-classes-fri/",
-      "description": ""
-    },
-    {
-      "title": "Central College Men's Track and Field  Dutch Holiday Preview",
-      "start": "2026-12-11T00:00:00",
-      "end": "2026-12-12T00:00:00",
-      "location": "Pella\\, Iowa\\, H.S. Kuyper Fieldhouse",
-      "url": "https://central.edu/event/central-college-mens-track-and-field-dutch-holiday-preview-2/",
-      "description": "Central College Men\u2019s Track and Field  Dutch Holiday Preview"
-    },
-    {
-      "title": "Central College Women's Track and Field  Dutch Holiday Preview",
-      "start": "2026-12-11T12:00:00",
-      "end": "2026-12-11T15:00:00",
-      "location": "Pella\\, Iowa\\, H.S. Kuyper Fieldhouse",
-      "url": "https://central.edu/event/central-college-womens-track-and-field-dutch-holiday-preview-2/",
-      "description": "Central College Women\u2019s Track and Field  Dutch Holiday Preview"
-    },
-    {
-      "title": "Christmas Candlelight Concerts",
-      "start": "2026-12-11T19:30:00",
-      "end": "2026-12-11T20:30:00",
-      "location": "Central Hall / Douwstra Auditorium\\, Peace St\\, Pella\\, IA\\, USA",
-      "url": "https://central.edu/event/christmas-candlelight-concerts-2/",
-      "description": "The Visual and Performing Arts Department presents the 52nd Annual Christmas Candlelight Concerts\\, featuring Central\u2019s A Cappella Choir and Scholte Strings."
-    },
     {
       "title": "Central College Men's Track and Field  Jimmy Grant Alumni Invitational\t - Limited roster",
       "start": "2026-12-12T00:00:00",
@@ -241,6 +209,38 @@
       "location": "Cedar Falls\\, Iowa",
       "url": "https://central.edu/event/central-college-mens-wrestling-vs-tbd-14/",
       "description": "Central College Men\u2019s Wrestling vs TBD"
+    },
+    {
+      "title": "Central College Men's Wrestling vs TBD",
+      "start": "2027-01-09T00:00:00",
+      "end": "2027-01-10T00:00:00",
+      "location": "Cedar Falls\\, Iowa",
+      "url": "https://central.edu/event/central-college-mens-wrestling-vs-tbd-9/",
+      "description": "Central College Men\u2019s Wrestling vs TBD"
+    },
+    {
+      "title": "Central College Men's Wrestling vs TBD",
+      "start": "2027-01-09T00:00:00",
+      "end": "2027-01-10T00:00:00",
+      "location": "Cedar Falls\\, Iowa",
+      "url": "https://central.edu/event/central-college-mens-wrestling-vs-tbd-10/",
+      "description": "Central College Men\u2019s Wrestling vs TBD"
+    },
+    {
+      "title": "Central College Men's Wrestling vs TBD",
+      "start": "2027-01-09T00:00:00",
+      "end": "2027-01-10T00:00:00",
+      "location": "Cedar Falls\\, Iowa",
+      "url": "https://central.edu/event/central-college-mens-wrestling-vs-tbd-12/",
+      "description": "Central College Men\u2019s Wrestling vs TBD"
+    },
+    {
+      "title": "Central College Women's Basketball at Loras",
+      "start": "2027-01-09T14:00:00",
+      "end": "2027-01-09T16:00:00",
+      "location": "Dubuque\\, Iowa",
+      "url": "https://central.edu/event/central-college-womens-basketball-at-loras-2/",
+      "description": "Central College Women\u2019s Basketball at Loras"
     }
   ]
 }
