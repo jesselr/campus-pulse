@@ -1,15 +1,7 @@
 {
-  "updated": "2026-12-14T18:20:06.602239Z",
+  "updated": "2026-12-15T14:15:44.736351Z",
   "source": "https://central.edu/events/list/?ical=1",
   "events": [
-    {
-      "title": "College-Wide Study Day",
-      "start": "2026-12-14T00:00:00",
-      "end": "2026-12-15T00:00:00",
-      "location": "",
-      "url": "https://central.edu/event/college-wide-study-day-3/",
-      "description": ""
-    },
     {
       "title": "Final Exams",
       "start": "2026-12-15T00:00:00",
@@ -48,7 +40,7 @@
       "end": "2026-12-18T19:00:00",
       "location": "Mount Vernon\\, Iowa",
       "url": "https://central.edu/event/central-college-mens-basketball-at-cornell/",
-      "description": "Central College Men\u2019s Basketball at Cornell"
+      "description": "Central College Men\u2019s Basketball at Cornell\\nStreaming Video: https://watchmidwestsports.com/cornellcollegeathletics/"
     },
     {
       "title": "Central College Women's Wrestling vs TBD",
@@ -241,6 +233,14 @@
       "location": "Mount Vernon\\, Iowa",
       "url": "https://central.edu/event/central-college-mens-wrestling-at-mike-duroe-invitational-2/",
       "description": "Central College Men\u2019s Wrestling at Mike Duroe Invitational"
+    },
+    {
+      "title": "Central College Men's Track and Field  Dutch Athletics Classic",
+      "start": "2027-01-16T00:00:00",
+      "end": "2027-01-17T00:00:00",
+      "location": "Pella\\, Iowa\\, H.S. Kuyper Fieldhouse",
+      "url": "https://central.edu/event/central-college-mens-track-and-field-dutch-athletics-classic-3/",
+      "description": "Central College Men\u2019s Track and Field  Dutch Athletics Classic"
     }
   ]
 }
