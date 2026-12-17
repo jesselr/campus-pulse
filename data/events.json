@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T13:36:07.411181Z",
+  "updated": "2026-12-17T18:47:10.026763Z",
   "source": "https://central.edu/events/list/?ical=1",
   "events": [
     {
@@ -9,14 +9,6 @@
       "location": "",
       "url": "https://central.edu/event/final-exams-5/",
       "description": ""
-    },
-    {
-      "title": "Metting about transfer credits/ Link to Teams Invite",
-      "start": "2026-12-17T10:30:00",
-      "end": "2026-12-17T11:00:00",
-      "location": "Teams Meeting- Virtual",
-      "url": "https://central.edu/event/metting-about-transfer-credits-link-to-teams-invite/",
-      "description": "_____________________________________________\\nFrom: Genesis Sierra-Zelaya\\nSent: Wednesday\\, December 16\\, 2026 10:21 AM\\nTo: Registrar\\nSubject: Re: Metting about transfer credits\\nCaut"
     },
     {
       "title": "Residence Halls close; College holiday shutdown begins at 4:30 p.m.",
@@ -241,6 +233,14 @@
       "location": "Pella\\, Iowa\\, H.S. Kuyper Fieldhouse",
       "url": "https://central.edu/event/central-college-mens-track-and-field-dutch-athletics-classic-3/",
       "description": "Central College Men\u2019s Track and Field  Dutch Athletics Classic"
+    },
+    {
+      "title": "Central College Women's Track and Field  Dutch Athletics Classic",
+      "start": "2027-01-16T00:00:00",
+      "end": "2027-01-17T00:00:00",
+      "location": "Pella\\, Iowa\\, H.S. Kuyper Fieldhouse",
+      "url": "https://central.edu/event/central-college-womens-track-and-field-dutch-athletics-classic-2/",
+      "description": "Central College Women\u2019s Track and Field  Dutch Athletics Classic"
     }
   ]
 }
