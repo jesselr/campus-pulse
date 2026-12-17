@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T18:10:56.022629Z",
+  "updated": "2026-12-17T00:27:01.253161Z",
   "source": "https://central.edu/events/list/?ical=1",
   "events": [
     {
@@ -7,15 +7,23 @@
       "start": "2026-12-15T00:00:00",
       "end": "2026-12-18T00:00:00",
       "location": "",
-      "url": "https://central.edu/event/final-exams-3/",
+      "url": "https://central.edu/event/final-exams-5/",
       "description": ""
+    },
+    {
+      "title": "Metting about transfer credits/ Link to Teams Invite",
+      "start": "2026-12-17T10:30:00",
+      "end": "2026-12-17T11:00:00",
+      "location": "Teams Meeting- Virtual",
+      "url": "https://central.edu/event/metting-about-transfer-credits-link-to-teams-invite/",
+      "description": "_____________________________________________\\nFrom: Genesis Sierra-Zelaya\\nSent: Wednesday\\, December 16\\, 2026 10:21 AM\\nTo: Registrar\\nSubject: Re: Metting about transfer credits\\nCaut"
     },
     {
       "title": "Residence Halls close; College holiday shutdown begins at 4:30 p.m.",
       "start": "2026-12-18T00:00:00",
       "end": "2026-12-19T00:00:00",
       "location": "",
-      "url": "https://central.edu/event/residence-halls-close-college-holiday-shutdown-begins-at-430-p-m/",
+      "url": "https://central.edu/event/residence-halls-close-college-holiday-shutdown-begins-at-430-p-m-2/",
       "description": ""
     },
     {
@@ -63,7 +71,7 @@
       "start": "2026-12-21T00:00:00",
       "end": "2026-12-22T00:00:00",
       "location": "",
-      "url": "https://central.edu/event/fall-semester-final-grades-due-mon-noon/",
+      "url": "https://central.edu/event/fall-semester-final-grades-due-mon-noon-2/",
       "description": ""
     },
     {
@@ -103,7 +111,7 @@
       "start": "2027-01-04T00:00:00",
       "end": "2027-01-05T00:00:00",
       "location": "",
-      "url": "https://central.edu/event/normal-college-operations-resume/",
+      "url": "https://central.edu/event/normal-college-operations-resume-2/",
       "description": ""
     },
     {
@@ -207,7 +215,7 @@
       "start": "2027-01-14T00:00:00",
       "end": "2027-01-15T00:00:00",
       "location": "",
-      "url": "https://central.edu/event/department-chair-workshop/",
+      "url": "https://central.edu/event/department-chair-workshop-2/",
       "description": ""
     },
     {
@@ -215,15 +223,7 @@
       "start": "2027-01-15T00:00:00",
       "end": "2027-01-16T00:00:00",
       "location": "",
-      "url": "https://central.edu/event/all-faculty-workshop/",
-      "description": ""
-    },
-    {
-      "title": "New Student Welcome Day/Orientation",
-      "start": "2027-01-16T00:00:00",
-      "end": "2027-01-17T00:00:00",
-      "location": "",
-      "url": "https://central.edu/event/new-student-welcome-day-orientation-2/",
+      "url": "https://central.edu/event/all-faculty-workshop-2/",
       "description": ""
     },
     {
