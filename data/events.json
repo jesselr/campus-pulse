@@ -1,15 +1,7 @@
 {
-  "updated": "2026-12-19T01:55:04.999324Z",
+  "updated": "2026-12-19T07:19:38.351970Z",
   "source": "https://central.edu/events/list/?ical=1",
   "events": [
-    {
-      "title": "Residence Halls close; College holiday shutdown begins at 4:30 p.m.",
-      "start": "2026-12-18T00:00:00",
-      "end": "2026-12-19T00:00:00",
-      "location": "",
-      "url": "https://central.edu/event/residence-halls-close-college-holiday-shutdown-begins-at-430-p-m-2/",
-      "description": ""
-    },
     {
       "title": "Central College Women's Basketball at Alverno (Wis.)",
       "start": "2026-12-19T14:00:00",
@@ -240,6 +232,14 @@
       "end": "2027-01-18T00:00:00",
       "location": "",
       "url": "https://central.edu/event/returning-students-arrive-6/",
+      "description": ""
+    },
+    {
+      "title": "Martin Luther King Day (alternate day of learning)",
+      "start": "2027-01-18T00:00:00",
+      "end": "2027-01-19T00:00:00",
+      "location": "",
+      "url": "https://central.edu/event/martin-luther-king-day-alternate-day-of-learning-3/",
       "description": ""
     }
   ]
