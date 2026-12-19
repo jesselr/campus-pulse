@@ -1,15 +1,7 @@
 {
-  "updated": "2026-12-19T20:47:36.714971Z",
+  "updated": "2026-12-19T23:40:58.756300Z",
   "source": "https://central.edu/events/list/?ical=1",
   "events": [
-    {
-      "title": "Central College Women's Basketball at Alverno (Wis.)",
-      "start": "2026-12-19T14:00:00",
-      "end": "2026-12-19T16:00:00",
-      "location": "Milwaukee\\, Wis.",
-      "url": "https://central.edu/event/central-college-womens-basketball-at-alverno-wis/",
-      "description": "Central College Women\u2019s Basketball at Alverno (Wis.)\\nStreaming Video: https://athletics.alverno.edu/sports/2026/7/31/alverno-athletics-broadcasts-on-hudl-tv.aspx"
-    },
     {
       "title": "Fall Semester Final Grades Due (Mon. Noon)",
       "start": "2026-12-21T00:00:00",
@@ -240,6 +232,14 @@
       "end": "2027-01-19T00:00:00",
       "location": "",
       "url": "https://central.edu/event/martin-luther-king-day-alternate-day-of-learning-3/",
+      "description": ""
+    },
+    {
+      "title": "Spring Semester Classes Begin",
+      "start": "2027-01-18T00:00:00",
+      "end": "2027-01-19T00:00:00",
+      "location": "",
+      "url": "https://central.edu/event/spring-semester-classes-begin-3/",
       "description": ""
     }
   ]
