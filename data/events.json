@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T22:57:46.990561Z",
+  "updated": "2026-12-19T01:55:04.999324Z",
   "source": "https://central.edu/events/list/?ical=1",
   "events": [
     {
@@ -9,38 +9,6 @@
       "location": "",
       "url": "https://central.edu/event/residence-halls-close-college-holiday-shutdown-begins-at-430-p-m-2/",
       "description": ""
-    },
-    {
-      "title": "Central College Women's Wrestling vs Adrian (Mich.)",
-      "start": "2026-12-18T15:00:00",
-      "end": "2026-12-18T18:00:00",
-      "location": "Nashville\\, Tenn.",
-      "url": "https://central.edu/event/central-college-womens-wrestling-vs-tbd/",
-      "description": "Central College Women\u2019s Wrestling vs Adrian (Mich.)"
-    },
-    {
-      "title": "Central College Women's Wrestling vs Ursinus (Pa.)",
-      "start": "2026-12-18T15:45:00",
-      "end": "2026-12-18T18:45:00",
-      "location": "Nashville\\, Tenn.",
-      "url": "https://central.edu/event/central-college-womens-wrestling-vs-tbd-2/",
-      "description": "Central College Women\u2019s Wrestling vs Ursinus (Pa.)"
-    },
-    {
-      "title": "Central College Women's Wrestling vs Huntingdon (Ala.)",
-      "start": "2026-12-18T16:30:00",
-      "end": "2026-12-18T19:30:00",
-      "location": "Nashville\\, Tenn.",
-      "url": "https://central.edu/event/central-college-womens-wrestling-vs-tbd-3/",
-      "description": "Central College Women\u2019s Wrestling vs Huntingdon (Ala.)"
-    },
-    {
-      "title": "Central College Men's Basketball at Cornell",
-      "start": "2026-12-18T17:00:00",
-      "end": "2026-12-18T19:00:00",
-      "location": "Mount Vernon\\, Iowa",
-      "url": "https://central.edu/event/central-college-mens-basketball-at-cornell/",
-      "description": "Central College Men\u2019s Basketball at Cornell\\nStreaming Video: https://watchmidwestsports.com/cornellcollegeathletics/"
     },
     {
       "title": "Central College Women's Basketball at Alverno (Wis.)",
@@ -240,6 +208,38 @@
       "end": "2027-01-17T00:00:00",
       "location": "",
       "url": "https://central.edu/event/new-student-welcome-day-orientation-3/",
+      "description": ""
+    },
+    {
+      "title": "Central College Women's Wrestling at Cliff Keen-Mike Duroe Invitational",
+      "start": "2027-01-16T09:00:00",
+      "end": "2027-01-16T12:00:00",
+      "location": "Mount Vernon\\, Iowa",
+      "url": "https://central.edu/event/central-college-womens-wrestling-at-cliff-keen-mike-duroe-invitational-2/",
+      "description": "Central College Women\u2019s Wrestling at Cliff Keen-Mike Duroe Invitational"
+    },
+    {
+      "title": "Central College Women's Basketball vs Buena Vista",
+      "start": "2027-01-16T14:00:00",
+      "end": "2027-01-16T16:00:00",
+      "location": "Pella\\, Iowa\\, P.H. Kuyper Gymnasium",
+      "url": "https://central.edu/event/central-college-womens-basketball-vs-buena-vista-2/",
+      "description": "Central College Women\u2019s Basketball vs Buena Vista\\nStreaming Video: https://www.centraldutchnetwork.com/centraldutchsports/"
+    },
+    {
+      "title": "Central College Men's Basketball vs Buena Vista",
+      "start": "2027-01-16T16:00:00",
+      "end": "2027-01-16T18:00:00",
+      "location": "Pella\\, Iowa\\, P.H. Kuyper Gymnasium",
+      "url": "https://central.edu/event/central-college-mens-basketball-vs-buena-vista-2/",
+      "description": "Central College Men\u2019s Basketball vs Buena Vista\\nStreaming Video: https://www.centraldutchnetwork.com/centraldutchsports/"
+    },
+    {
+      "title": "Returning Students Arrive",
+      "start": "2027-01-17T00:00:00",
+      "end": "2027-01-18T00:00:00",
+      "location": "",
+      "url": "https://central.edu/event/returning-students-arrive-6/",
       "description": ""
     }
   ]
