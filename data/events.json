@@ -1,15 +1,7 @@
 {
-  "updated": "2026-12-22T00:54:52.654432Z",
+  "updated": "2026-12-22T07:14:35.644659Z",
   "source": "https://central.edu/events/list/?ical=1",
   "events": [
-    {
-      "title": "Fall Semester Final Grades Due (Mon. Noon)",
-      "start": "2026-12-21T00:00:00",
-      "end": "2026-12-22T00:00:00",
-      "location": "",
-      "url": "https://central.edu/event/fall-semester-final-grades-due-mon-noon-2/",
-      "description": ""
-    },
     {
       "title": "Central College Men's Basketball vs St. Scholastica (Minn.)",
       "start": "2026-12-29T15:00:00",
@@ -240,6 +232,14 @@
       "end": "2027-01-19T00:00:00",
       "location": "",
       "url": "https://central.edu/event/spring-semester-classes-begin-3/",
+      "description": ""
+    },
+    {
+      "title": "Add/Drop Period",
+      "start": "2027-01-18T00:00:00",
+      "end": "2027-01-30T00:00:00",
+      "location": "",
+      "url": "https://central.edu/event/add-drop-period-3/",
       "description": ""
     }
   ]
